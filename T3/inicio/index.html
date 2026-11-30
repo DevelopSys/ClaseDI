@@ -15,9 +15,14 @@
       integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
       crossorigin="anonymous"
     ></script>
+    <link href="./index.css" rel="stylesheet" />
     <title>Document</title>
   </head>
   <body>
+    <script>
+      // es codigo JS
+      console.log("Codigo de mi JS ejecutado");
+    </script>
     <div class="container mt-4">
       <h1>App Javascript</h1>
 
@@ -26,17 +31,28 @@
         class="form-control mt-4"
         placeholder="introduce tu nombre"
       />
-
       <input
         type="text"
         class="form-control mt-4"
         placeholder="introduce tu apellido"
       />
       <input
+        max="90"
+        min="18"
         type="number"
         class="form-control mt-4"
         placeholder="introduce tu edad"
       />
+      <input
+        type="email"
+        placeholder="introduce tu mai"
+        class="form-control mt-4"
+      />
+      <button class="btn-solid btn-styled theme-success mt-4 w-100">
+        Agregar
+      </button>
     </div>
+    <script src="./index.js"></script>
+    <!-- <script src="./indexTest.js"></script> -->
   </body>
 </html>
