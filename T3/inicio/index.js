@@ -33,6 +33,7 @@ if (nombreInput != null) {
 } */
 Swal.fire({
   title: "Drag me!",
-  icon: "success",
+  icon: "error",
   draggable: true,
+  theme: "dark",
 });
