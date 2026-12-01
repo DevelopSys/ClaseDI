@@ -35,7 +35,18 @@ btnAdd.addEventListener("click", (event) => {
     "btn-solid btn-styled theme-danger col ms-4",
     "Eliminar",
     () => {
-      nodoLI.remove();
+      // nodoLI.remove();
+      /* setTimeout(() => {
+        console.log("Ejecucion correcta");
+      }, 2000); */
+      let interno = 0;
+      let intervalo = setInterval(() => {
+        console.log(`Ejecucion del elemento ${nodoLI.textContent}`);
+        interno++;
+        if (interno == 10) {
+          clearInterval(intervalo);
+        }
+      }, 1000);
     },
   );
   nodoLI.append(nodoBtn);
