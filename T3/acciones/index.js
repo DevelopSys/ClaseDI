@@ -35,18 +35,30 @@ btnAdd.addEventListener("click", (event) => {
     "btn-solid btn-styled theme-danger col ms-4",
     "Eliminar",
     () => {
+      nodoLI.classList.remove("animate__fadeInRight");
+      nodoLI.classList.add("animate__wobble");
+      setTimeout(() => {
+        nodoLI.classList.remove("animate__swing");
+        nodoLI.classList.add("animate__fadeOutRight");
+        setTimeout(() => {
+          nodoLI.remove();
+        }, 500);
+      }, 700);
+      // animacion 1 -> 0.5
+      // animacion 2 -> 0.5
+      // remove
       // nodoLI.remove();
       /* setTimeout(() => {
         console.log("Ejecucion correcta");
       }, 2000); */
-      let interno = 0;
+      /* let interno = 0;
       let intervalo = setInterval(() => {
         console.log(`Ejecucion del elemento ${nodoLI.textContent}`);
         interno++;
         if (interno == 10) {
           clearInterval(intervalo);
         }
-      }, 1000);
+      }, 1000); */
     },
   );
   nodoLI.append(nodoBtn);
@@ -54,8 +66,12 @@ btnAdd.addEventListener("click", (event) => {
 
   contador++;
 });
-btnClear.addEventListener("click", (event) => {});
-btnDel.addEventListener("click", (event) => {});
+btnClear.addEventListener("click", (event) => {
+  listUL.innerHTML = "";
+});
+btnDel.addEventListener("click", (event) => {
+  listUL.remove();
+});
 
 function createNode(type, classList, text, listener) {
   let nodo = document.createElement(type);
